@@ -4,7 +4,19 @@
 
 ## 安装与使用
 
-将项目中的 `debug-mentor` 文件夹复制到个人 Codex Skills 目录。默认安装位置是 `~/.codex/skills/debug-mentor/SKILL.md`。如果配置了 `CODEX_HOME`，请把文件夹放在该目录的 `skills/` 下。
+**项目安装**（默认）：在要使用这个技能的项目根目录运行以下命令。
+
+```sh
+npx skills add jiaxinzheng468-spec/DebugMentor --skill debug-mentor -a codex
+```
+
+**全局安装**：如果想让当前用户的所有 Codex 项目都能使用这个技能，在任意目录运行带 `-g` 的命令即可。
+
+```sh
+npx skills add jiaxinzheng468-spec/DebugMentor --skill debug-mentor -a codex -g
+```
+
+**手动安装**：将项目中的 `debug-mentor` 文件夹复制到个人 Codex Skills 目录。默认安装位置是 `~/.codex/skills/debug-mentor/SKILL.md`。如果配置了 `CODEX_HOME`，请把文件夹放在该目录的 `skills/` 下。
 
 在项目聊天中照常提问即可，也可以在请求开头写 `$debug-mentor` 点名使用。例如：
 
